@@ -20,3 +20,5 @@ alt=DSR2.PNG
 
 alt=DSR2.PNG
 
+1. Вводим цифру в ячейку в которой "*"
+2. Обучаем кнопкой "Train ACF recogniser" или кнопкой на клавиатуре Insert 
