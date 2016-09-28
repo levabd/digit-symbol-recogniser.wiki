@@ -86,17 +86,17 @@ alt=DSR8.PNG
 `MaxACFNormaDeviation9 == 2`
 
 Для тестовой более лояльные коэффициенты в DigitCaptchaRecogniser.exe.config
-`MaxAngleForSeven == 0,0514`
-`MinICF == 0,76`
-`MaxACFNormaDeviation0 == 5`
-`MaxACFNormaDeviation1 == 10`
-`MaxACFNormaDeviation2 == 10`
-`MaxACFNormaDeviation3 == 10`
-`MaxACFNormaDeviation4 == 10`
-`MaxACFNormaDeviation5 == 8`
-`MaxACFNormaDeviation6 == 8`
-`MaxACFNormaDeviation7 == 10`
-`MaxACFNormaDeviation8 == 5`
-`MaxACFNormaDeviation9 == 5`
+``MaxAngleForSeven == 0,0514``
+``MinICF == 0,76``
+``MaxACFNormaDeviation0 == 5``
+``MaxACFNormaDeviation1 == 10``
+``MaxACFNormaDeviation2 == 10``
+``MaxACFNormaDeviation3 == 10``
+``MaxACFNormaDeviation4 == 10``
+``MaxACFNormaDeviation5 == 8``
+``MaxACFNormaDeviation6 == 8``
+``MaxACFNormaDeviation7 == 10``
+``MaxACFNormaDeviation8 == 5``
+``MaxACFNormaDeviation9 == 5``
 
 Если необходимо жостко обучий цифру, то меняем MaxAngleForSeven == 0, и обучаем ее.
