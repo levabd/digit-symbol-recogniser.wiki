@@ -1,4 +1,4 @@
-alt=DSR1.PNG
+![DSR1.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR1.PNG)
 
 Интерфейс программы DigitSymbolRecogniser
 
@@ -11,14 +11,14 @@ alt=DSR1.PNG
 
 ### Загрузка изображений для обучения
 
-alt=DSR2.PNG
+![DSR2.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR2.PNG)
 
 1. Кнопка "Open Image... "
 2. В открывшемся окне вибираем изображение, жмем "Открыть"
 
 ### Обучение тестовой выборки
 
-alt=DSR3.PNG
+![DSR3.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR3.PNG)
 
 1. Вводим цифру в ячейку в которой "*"
 2. Обучаем кнопкой "Train ACF recogniser" или кнопкой на клавиатуре Insert 
@@ -27,7 +27,7 @@ alt=DSR3.PNG
 
 Если на одном изображении 2 одинаковые цифры, то обучаем по очереди, сначала одну, потом другую.
 
-alt=DSR4.PNG
+![DSR4.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR4.PNG)
 
 ### Корректировка из серии 6890
 Если распознало неправильно из серии "6890", но в красном прямоугольнике правильная цифра, то 
@@ -44,11 +44,11 @@ alt=DSR4.PNG
 
 Было
 
-alt=DSR5.PNG
+![DSR5.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR5.PNG)
 
 После корректировки "6890"
 
-alt=DSR6.PNG
+![DSR6.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR6.PNG)
 
 **!Важно**
 
@@ -56,7 +56,7 @@ alt=DSR6.PNG
 
 Пример: Неправильно распознало 5 цифру "9", в красном прямоугольнике значение "8"
 
-alt=DSR7.PNG
+![DSR7.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR7.PNG)
 
 ### Проверка правильности обучения
 
@@ -65,8 +65,8 @@ alt=DSR7.PNG
 3. Кнопкой "Test first n" запускаем на проверку
 
 Результатом проверки будет перечень изображений неправильно обученых либо их отсутствие.
- 
-alt=DSR8.PNG
+
+![DSR8.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR8.PNG)
 
 ### Коэффициенты
 После смены значений в DigitCaptchaRecogniser.exe.config необходимо перезапускать программу DigitSymbolRecogniser.
