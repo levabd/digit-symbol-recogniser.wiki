@@ -67,3 +67,34 @@ alt=DSR7.PNG
 Результатом проверки будет перечень изображений неправильно обученых либо их отсутствие.
  
 alt=DSR8.PNG
+
+### Коэффициенты
+ Для обучающей выборки были использованы следуюшие коэффициенты в DigitCaptchaRecogniser.exe.config
+MaxAngleForSeven == 0,0514
+MinICF == 0,85
+MaxACFNormaDeviation0 == 2
+MaxACFNormaDeviation1 == 2
+MaxACFNormaDeviation2 == 2
+MaxACFNormaDeviation3 == 2
+MaxACFNormaDeviation4 == 2
+MaxACFNormaDeviation5 == 2
+MaxACFNormaDeviation6 == 2
+MaxACFNormaDeviation7 == 2
+MaxACFNormaDeviation8 == 2
+MaxACFNormaDeviation9 == 2
+
+Для тестовой более лояльные коэффициенты в DigitCaptchaRecogniser.exe.config
+MaxAngleForSeven == 0,0514
+MinICF == 0,76
+MaxACFNormaDeviation0 == 5
+MaxACFNormaDeviation1 == 10
+MaxACFNormaDeviation2 == 10
+MaxACFNormaDeviation3 == 10
+MaxACFNormaDeviation4 == 10
+MaxACFNormaDeviation5 == 8
+MaxACFNormaDeviation6 == 8
+MaxACFNormaDeviation7 == 10
+MaxACFNormaDeviation8 == 5
+MaxACFNormaDeviation9 == 5
+
+Если необходимо жостко обучий цифру, то меняем MaxAngleForSeven == 0, и обучаем ее.
