@@ -89,7 +89,7 @@ alt=DSR8.PNG
 Для тестовой более лояльные коэффициенты в DigitCaptchaRecogniser.exe.config
 
 * MaxAngleForSeven == 0,0514
-* MinICF == 0,76```
+* MinICF == 0,76
 * MaxACFNormaDeviation0 == 5
 * MaxACFNormaDeviation1 == 10
 * MaxACFNormaDeviation2 == 10
