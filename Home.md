@@ -1,1 +1,5 @@
-Welcome to the digit-symbol-recogniser wiki!
+Добро пожаловать в инструкцию по использованию!
+
+#Оглавление:
+- [Распознавание и демонстрация](#instructions-demo)
+- [Обучение](#instructions-training)
