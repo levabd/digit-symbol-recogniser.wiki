@@ -1,4 +1,4 @@
-Запускаем DigitSymbolRecogniser.exe
+DigitSymbolRecogniser служит для распознавания, обучения и демонстрации группового распознавания изображений
 
 digits.bin должно быть в каталоге с DigitSymbolRecogniser.exe
 
