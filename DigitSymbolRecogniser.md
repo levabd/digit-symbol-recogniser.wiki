@@ -40,10 +40,14 @@ alt=DSR4.PNG
 6. Сохраняем кнопкой "Save templates"
 7. Перезаписываем существующий  digits.bin
 
+Пример:
+
 Было
+
 alt=DSR5.PNG
 
 После корректировки "6890"
+
 alt=DSR6.PNG
 
 
