@@ -64,7 +64,7 @@ digits.bin должно быть в каталоге с DigitSymbolRecogniser.ex
 
 ![DSR7.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR7.PNG)
 
-### Проверка правильности обучения
+### Проверка правильности и демонстрация обучения
 
 1. Кнопкой "Select" загружаем teached.csv файл.
 2. Вводим значение n (количество изображений для проверки/сравнения обученых и реальных значений)
