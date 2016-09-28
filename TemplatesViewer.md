@@ -1,6 +1,6 @@
 Запускаем TemplatesViewer.exe
 
-alt=tvmain.png
+![tvmain.png](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/tvmain.png)
 
 Кнопкой «Open templates» открываем digits.bin
 
@@ -8,7 +8,7 @@ digits.bin – файл в котором хранятся тепмлейты н
  
 Если в процессе обучения необходимо изменить значение темплейта, то
 
-alt=tvrename.png
+![tvrename.png](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/tvrename.png)
 
 1. 2 раза левой кнопкой мыши щелкаем по значению темплейта, которое нужно изменить
 2. Вводим нужное значение
