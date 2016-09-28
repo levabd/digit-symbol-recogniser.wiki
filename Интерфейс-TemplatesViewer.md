@@ -1,4 +1,4 @@
-Запускаем TemplatesViewer.exe
+TemplatesViewer служит для просмотра и редактирования обученных прецендентов для обучающей выборки.
 
 ![tvmain.png](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/tvmain.png)
 
