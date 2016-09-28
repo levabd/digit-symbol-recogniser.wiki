@@ -3,6 +3,7 @@
 [[https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/doc/test-training-hard-soft.png|alt=TemplatesViewer.exe]]
 
 Кнопкой «Open templates» открываем digits.bin
+
 digits.bin – файл в котором хранятся тепмлейты наученные при обучении программы DigitSymbolRecogniser.exe
  
 Если в процессе обучения необходимо изменить значение темплейта, то
