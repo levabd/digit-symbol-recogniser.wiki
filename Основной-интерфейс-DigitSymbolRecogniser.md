@@ -1,3 +1,6 @@
+Запускаем DigitSymbolRecogniser.exe
+digits.bin должно быть в каталоге с DigitSymbolRecogniser.exe
+
 ![DSR1.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR1.PNG)
 
 Интерфейс программы DigitSymbolRecogniser
