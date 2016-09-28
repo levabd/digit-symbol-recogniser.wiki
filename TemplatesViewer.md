@@ -1,12 +1,13 @@
 Запускаем TemplatesViewer.exe
 
-[[https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/doc/test-training-hard-soft.png|alt=TemplatesViewer.exe]]
+[[https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/doc/test-training-hard-soft.png|alt=tvmain.png]]
 
 Кнопкой «Open templates» открываем digits.bin
 
 digits.bin – файл в котором хранятся тепмлейты наученные при обучении программы DigitSymbolRecogniser.exe
  
 Если в процессе обучения необходимо изменить значение темплейта, то
+[[https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/doc/test-training-hard-soft.png|alt=tvrename.png]]
 
 1. 2 раза левой кнопкой мыши щелкаем по значению темлейта, которое нужно изменит
 2. Вводим нужное значение
