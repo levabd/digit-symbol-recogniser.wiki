@@ -20,6 +20,8 @@
 
 ![DSR3.PNG](https://github.com/levabd/digit-symbol-recogniser/blob/master/resources/wiki/DSR3.PNG)
 
+В самом интерфейсе видим шаги алгоритма распознавания
+
 1. Вводим цифру в ячейку в которой "*"
 2. Обучаем кнопкой "Train ACF recogniser" или кнопкой на клавиатуре Insert 
 3. Обновляем отображение изображения либо кнопкой "Refresh" или кнопкой на клавиатуре Enter
